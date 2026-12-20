@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">JsonLab18</string>
+    <string name="balance_hint">Минимальный баланс</string>
+    <string name="filter_button">Фильтр</string>
+    <string name="sort_button">Сортировка</string>
+    <string name="sum_button">Сумма</string>
+    <string name="group_button">Группы</string>
+    <string name="owner_hint">Владелец</string>
+    <string name="new_balance_hint">Баланс</string>
+    <string name="bank_hint">Банк</string>
+    <string name="bic_hint">БИК</string>
+    <string name="cards_hint">Карты через запятую</string>
+    <string name="blocked_checkbox">Заблокирован</string>
+    <string name="add_button">Добавить и в JSON</string>
+    <string name="total_prefix">Сумма balance: %1$.2f</string>
+    <string name="groups_prefix">Группы blocked: %1$s</string>
+    <string name="json_prefix">JSON:\n%1$s</string>
+    <string name="invalid_number">Введите корректное число</string>
+    <string name="fill_fields">Заполните все поля</string>
+    <string name="cards_count">карт: %1$d</string>
+</resources>

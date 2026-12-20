@@ -1,0 +1,14 @@
+{
+  "accounts": [
+    {"id": 1, "owner": "Иванов И.И.", "balance": 15230.75, "blocked": false,
+      "bank": {"name": "СберПлюс", "bic": "044525225"},
+      "cards": ["Visa", "Mir"]},
+    {"id": 2, "owner": "Кузнецова О.П.", "balance": 980.0, "blocked": true,
+      "bank": {"name": "АльфаБанк", "bic": "044525593"},
+      "cards": ["Mir"]},
+    {"id": 3, "owner": "Петров С.А.", "balance": 450000.0, "blocked": false,
+      "bank": {"name": "ТехноБанк", "bic": "044525777"},
+      "cards": ["Visa", "Mastercard", "Mir"]}
+  ],
+  "total": 3
+}
